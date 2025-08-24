@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IoT Device Security Scanner</title>
+</head>
+<body>
+    <h1>IoT Device Security Scanner</h1>
+    <form method="POST" action="/scan">
+        <label>Enter Subnet (e.g. 192.168.0.0/24):</label>
+        <input type="text" name="subnet" required>
+        <button type="submit">Scan</button>
+    </form>
+    <br>
+    <a href="/devices">Show Connected Devices</a>
+</body>
+</html>
